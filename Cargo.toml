@@ -1,0 +1,10 @@
+[package]
+name = "procedural_spider"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bevy = "0.18"
+
+[dev-dependencies]
+criterion = "0.5"
